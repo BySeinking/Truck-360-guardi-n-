@@ -1,0 +1,31 @@
+Copyright (c) 2025-2026 José Eduardo Beltrán Palacios (BySenky / BySeinking). Todos los derechos reservados.
+
+Este repositorio se publica en GitHub con fines de portafolio profesional y
+demostración técnica. El código fuente es visible públicamente, pero NO se
+concede ninguna licencia de uso, copia, modificación, distribución o
+creación de trabajos derivados, salvo autorización expresa y por escrito
+del autor.
+
+En particular, sin autorización previa por escrito, queda prohibido:
+  - Usar este código, en todo o en parte, en productos comerciales o de
+    producción, incluyendo sistemas de asistencia a la conducción (ADAS)
+    o de mitigación de colisiones reales.
+  - Redistribuir el código fuente o binarios derivados de él.
+  - Reclamar autoría total o parcial de este trabajo.
+
+Para solicitar permisos de uso, colaboración, o licenciamiento comercial,
+contactar a:
+
+    José Eduardo Beltrán Palacios
+    byseinking@gmail.com
+    El Salvador
+
+-------------------------------------------------------------------------------
+NOTA PARA QUIEN CLONA O AUDITA ESTE REPOSITORIO
+-------------------------------------------------------------------------------
+Este proyecto (TG360 / Truck 360 Guardian) es un ejercicio de arquitectura de
+software para sistemas embebidos de tiempo real crítico, desarrollado como
+pieza de portafolio. No ha sido certificado, validado en hardware real, ni
+sometido a un proceso de homologación funcional (ISO 26262 / ASIL-D). NO debe
+instalarse ni operarse en un vehículo real. Ver DISCLAIMER en el README.md
+principal para más detalle.

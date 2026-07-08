@@ -1,0 +1,26 @@
+name: build-and-test
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar dependencias
+        run: sudo apt-get update && sudo apt-get install -y cmake g++ libatomic1
+
+      - name: Configurar
+        run: cmake -B build -DCMAKE_BUILD_TYPE=Release -DTG360_BUILD_TESTS=ON
+
+      - name: Compilar
+        run: cmake --build build --config Release -j
+
+      - name: Probar (integración end-to-end)
+        working-directory: build
+        run: ctest --output-on-failure
